@@ -1,0 +1,67 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+.phone{
+    background-color:rgb(83, 75, 75);
+    border: 20px;
+    width: 320px;
+    height: 600px;
+    box-shadow: 0 30px 30px black;
+    border-radius: 25px;
+    background-image:url("photo1.jpt.jpeg");
+    background-size: cover;
+}
+.div2{
+    width: 120px;
+    height: 15px;  
+    border-radius: 10px;
+    background-color: black;
+    margin-left: 100px;
+}
+.div3{
+    border-radius: 10px;
+    height: 5px;
+    width: 120px;
+    margin-left: 100px;
+    border: none;
+    margin-top: 170%;
+}
+.div4{
+    margin-left: 280px;
+    margin-top:-10px ;
+}
+h3{
+    color: rgb(255, 17, 17);
+    margin-top: 47px;
+    margin-left: 121px;
+}
+.div5{
+    margin-left: 250px;
+    margin-top:-18px ;
+}
+.div6{
+    margin-left: 220px;
+    margin-top:-18px ;
+}
+h4{
+    color: white;
+    margin-left: 20px;
+    margin-top: -20px;
+}
+h1{
+    color: rgb(255, 0, 0);
+    font-size: 100px;
+    font-weight: bold;
+    margin-left: 40px;
+    margin-top: -40px;
+}
+
+.d{
+    margin-left: 250px;
+    margin-top: 350px;
+}
+.div8{
+    margin-top:-25px;
+    margin-left: 12px;
+}
